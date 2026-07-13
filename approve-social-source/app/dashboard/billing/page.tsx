@@ -1,0 +1,1 @@
+import {AppShell} from "@/components/app-shell";import{Billing}from "@/components/settings-pages";export default function Page(){return <AppShell title="Abrechnung" subtitle="Plan und Rechnungen"><Billing/></AppShell>}

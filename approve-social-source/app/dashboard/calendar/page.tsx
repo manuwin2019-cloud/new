@@ -1,0 +1,1 @@
+import { AppShell,NewPostLink } from "@/components/app-shell";import {ContentCalendar} from "@/components/content-calendar";export default function CalendarPage(){return <AppShell title="Content-Kalender" subtitle="Juli 2026" action={<NewPostLink/>}><ContentCalendar/></AppShell>}

@@ -1,0 +1,1 @@
+import {AppShell} from "@/components/app-shell";import{Notifications}from "@/components/settings-pages";export default function Page(){return <AppShell title="Benachrichtigungen" subtitle="3 ungelesen"><Notifications/></AppShell>}

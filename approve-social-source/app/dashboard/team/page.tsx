@@ -1,0 +1,1 @@
+import {AppShell} from "@/components/app-shell";import{Team}from "@/components/settings-pages";export default function Page(){return <AppShell title="Team" subtitle="Mitglieder und Rollen"><Team/></AppShell>}
